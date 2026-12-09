@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171313">
+  <meta name="description" content="Cardápio do Tulipas Bar: petiscos, bebidas e karaokê.">
+  <title>Tulipas Bar | Cardápio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#inicio"><img src="logo-tulipas.jpg" alt=""><span>TULIPAS <small>bar</small></span></a>
+      <nav aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a class="pill" href="karaoke.pdf" target="_blank" rel="noopener">♫ Karaokê</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="wrap hero" id="inicio">
+      <h1>Seu lugar para<br><em>comer, beber</em><br>e cantar.</h1>
+      <p>Chame a galera, escolha seu petisco favorito e solte a voz no karaokê do Tulipas Bar.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#cardapio">Ver cardápio</a>
+        <a class="btn btn-outline" href="karaoke.pdf" target="_blank" rel="noopener">♫ Lista de músicas</a>
+      </div>
+    </section>
+
+    <section class="wrap" id="cardapio">
+      <h2>Cardápio</h2>
+      <p class="muted">O pedido é feito direto com o atendente.</p>
+      <div class="filterbar" role="group" aria-label="Filtrar cardápio">
+        <button class="filter" data-filter="todos" aria-pressed="true">Tudo</button>
+        <button class="filter" data-filter="petiscos" aria-pressed="false">Petiscos</button>
+        <button class="filter" data-filter="bebidas" aria-pressed="false">Bebidas</button>
+      </div>
+      <input class="search" id="search" type="search" placeholder="Buscar no cardápio" aria-label="Buscar no cardápio">
+      <p class="muted" id="empty" role="status" hidden>Nenhum item encontrado. Tente outro nome.</p>
+      <div class="menu-grid">
+      <section class="menu-section" data-category="petiscos" id="petiscos">
+        <h3>Petiscos</h3>
+        <p class="section-note">Porções de tamanho único.</p>
+        <ul>
+          <li class="item"><span class="item-name">Batata frita</span><span class="price">R$ 25,00</span></li>
+          <li class="item"><span class="item-name">Batata turbinada</span><span class="price">R$ 35,00</span></li>
+          <li class="item"><span class="item-name">Aipim frito</span><span class="price">R$ 25,00</span></li>
+          <li class="item"><span class="item-name">Linguiça calabresa</span><span class="price">R$ 30,00</span></li>
+          <li class="item"><span class="item-name">Linguiça mineira</span><span class="price">R$ 35,00</span></li>
+          <li class="item"><span class="item-name">Frango à passarinho</span><span class="price">R$ 40,00</span></li>
+          <li class="item"><span class="item-name">Gurjão de frango</span><span class="price">R$ 35,00</span></li>
+          <li class="item"><span class="item-name">Gurjão de peixe</span><span class="price">R$ 35,00</span></li>
+          <li class="item"><span class="item-name">Camarão frito</span><span class="price">R$ 60,00</span></li>
+          <li class="item"><span class="item-name">Sardinha frita</span><span class="price">R$ 20,00</span></li>
+          <li class="item"><span class="item-name">Porção com 10 pastéis</span><span class="price">R$ 25,00</span></li>
+          <li class="item"><span class="item-name">Carne seca com aipim</span><span class="price">R$ 70,00</span></li>
+          <li class="item"><span class="item-name">Torresmo</span><span class="price">R$ 20,00</span></li>
+          <li class="item"><span class="item-name">Salame</span><span class="price">R$ 15,00</span></li>
+          <li class="item"><span class="item-name">Azeitona</span><span class="price">R$ 8,00</span></li>
+          <li class="item"><span class="item-name">Salgadinho (porção)</span><span class="price">R$ 35,00</span></li>
+        </ul>
+      </section>
+      <section class="menu-section" data-category="bebidas" id="bebidas">
+        <h3>Bebidas</h3>
+        <p class="section-note">Consulte a disponibilidade com o atendente.</p>
+        <ul>
+          <li class="item"><span class="item-name">Cracudilha</span><span class="price">R$ 5,00</span></li>
+          <li class="item"><span class="item-name">Brahma / Antarctica (lata)</span><span class="price">R$ 8,00</span></li>
+          <li class="item"><span class="item-name">Heineken / Império / Amstel (lata)</span><span class="price">R$ 10,00</span></li>
+          <li class="item"><span class="item-name">Brahma / Antarctica (600 ml)</span><span class="price">R$ 12,00</span></li>
+          <li class="item"><span class="item-name">Heineken / Império (600 ml)</span><span class="price">R$ 15,00</span></li>
+          <li class="item"><span class="item-name">Skol Beats</span><span class="price">R$ 12,00</span></li>
+          <li class="item"><span class="item-name">Água sem gás</span><span class="price">R$ 4,00</span></li>
+          <li class="item"><span class="item-name">Água com gás</span><span class="price">R$ 4,50</span></li>
+          <li class="item"><span class="item-name">Refrigerante lata</span><span class="price">R$ 7,00</span></li>
+          <li class="item"><span class="item-name">Coca-Cola 2 litros</span><span class="price">R$ 18,00</span></li>
+          <li class="item"><span class="item-name">Água tônica</span><span class="price">R$ 7,00</span></li>
+          <li class="item"><span class="item-name">Red Bull</span><span class="price">R$ 15,00</span></li>
+          <li class="item"><span class="item-name">Ice (Smirnoff ou similar)</span><span class="price">R$ 12,00</span></li>
+          <li class="item"><span class="item-name">Caipirinha</span><span class="price">R$ 15,00</span></li>
+          <li class="item"><span class="item-name">Caipivodka</span><span class="price">R$ 17,00</span></li>
+          <li class="item"><span class="item-name">Pink Moon</span><span class="price">R$ 8,00</span></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+
+    <section class="wrap" id="karaoke">
+      <div class="karaoke-box">
+        <h2>O palco é seu 🎤</h2>
+        <p>Abra a lista, anote o código da sua música e venha soltar a voz.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="karaoke.pdf" target="_blank" rel="noopener">♫ Ver lista de músicas</a>
+          <a class="btn btn-outline" href="karaoke.pdf" download="tulipas-karaoke.pdf">Baixar </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <strong>TULIPAS bar</strong>
+    <p><a href="https://www.instagram.com/tulipasbar_marica/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://search.google.com/local/writereview?placeid=ChIJK2GXW8ntmQARc7FZza3Lg2k" target="_blank" rel="noopener noreferrer">Avalie no Google</a></p>
+    <p>Preços sujeitos a confirmação no local.</p>
+    <p>Site desenvolvido por <a href="https://devcelso.netlify.app/" target="_blank" rel="noopener noreferrer">Celso Antunes</a></p>
+  </footer>
+</body>
+</html>
